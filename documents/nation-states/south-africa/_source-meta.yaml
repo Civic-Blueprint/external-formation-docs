@@ -1,0 +1,47 @@
+document:
+  name: "Constitution of the Republic of South Africa, 1996"
+  short_name: "South Africa Constitution"
+  jurisdiction: "Republic of South Africa"
+  jurisdiction_type: "nation-state"
+  adopted: "1996-12-18"
+  current_version_or_revision: "Government text with amendments reflected on official portals"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "en"
+  official_languages:
+    - "English"
+    - "isiNdebele"
+    - "isiXhosa"
+    - "isiZulu"
+    - "Sepedi"
+    - "Sesotho"
+    - "Setswana"
+    - "siSwati"
+    - "Tshivenda"
+    - "Xitsonga"
+    - "Afrikaans"
+  available_translations:
+    - "https://www.gov.za/constitution"
+    - "https://www.justice.gov.za/constitution/pdf.html"
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "original-language-only"
+
+source:
+  canonical_url: "https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-04-feb-1997"
+  alternate_urls:
+    - "https://www.justice.gov.za/constitution/pdf.html"
+    - "https://www.justice.gov.za/constitution/SAConstitution-web-eng.pdf"
+  official_publisher: "South African Government / Department of Justice and Constitutional Development"
+  constitute_project_url: "https://www.constituteproject.org/constitution/South_Africa_2012"
+  copyright_status: "government-edict"
+  copyright_notes: "Official constitutional text published by the South African government."
+  sourcing_notes: "Repository retains high-signal excerpts for comparative analysis rather than the full consolidated constitution."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/south-africa-constitution-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Strong early comparison source because dignity, equality, socio-economic rights, and accountable administration are all explicit."

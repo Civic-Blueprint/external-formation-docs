@@ -1,0 +1,37 @@
+document:
+  name: "Constitution of India - Preamble, Part III, and Part IV excerpts"
+  short_name: "India constitutional excerpts"
+  jurisdiction: "Republic of India"
+  jurisdiction_type: "nation-state"
+  adopted: "1950-01-26"
+  current_version_or_revision: "Government of India constitutional text as published by the Legislative Department"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "en"
+  official_languages:
+    - "English"
+    - "Hindi"
+  available_translations:
+    - "https://legislative.gov.in/constitution-of-india/"
+    - "https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf"
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_url: "https://legislative.gov.in/constitution-of-india/"
+  alternate_urls:
+    - "https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf"
+  official_publisher: "Legislative Department, Ministry of Law and Justice, Government of India"
+  constitute_project_url: "https://www.constituteproject.org/constitution/India_2016"
+  copyright_status: "government-edict"
+  copyright_notes: "Government-published constitutional text."
+  sourcing_notes: "Repository retains the Preamble plus selected Fundamental Rights and Directive Principles that most directly bear on Civic Blueprint's principles."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/india-constitutional-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Important comparator because it combines a rights charter with directive social obligations and constitutional fraternity language."

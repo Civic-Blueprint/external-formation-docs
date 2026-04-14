@@ -1,0 +1,36 @@
+document:
+  name: "Mondragon cooperative principles"
+  short_name: "Mondragon principles"
+  jurisdiction: "Mondragon Corporation"
+  jurisdiction_type: "organization"
+  adopted: "1987"
+  current_version_or_revision: "Current public statement on corporate website"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-principles"
+
+language:
+  original: "es"
+  official_languages:
+    - "Spanish"
+    - "Basque"
+  available_translations:
+    - "https://www.mondragon-corporation.com/en/about-us/"
+  native_expert_needed: true
+  native_expert_language: "Spanish or Basque"
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_url: "https://www.mondragon-corporation.com/en/about-us/"
+  alternate_urls:
+    - "https://www.mondragon-corporation.com/wp-content/uploads/docs/DOC_codigo_etico_EN.pdf"
+  official_publisher: "Mondragon Corporation"
+  constitute_project_url: ""
+  copyright_status: "public-publication"
+  copyright_notes: "Publicly published organizational principles."
+  sourcing_notes: "Retains the ten cooperative principles as presented on the official site."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/mondragon-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Included as an organizational constitution centered on labor, democratic control, solidarity, and social transformation."

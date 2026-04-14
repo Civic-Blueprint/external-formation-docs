@@ -1,0 +1,35 @@
+document:
+  name: "Montana Constitution - selected excerpts"
+  short_name: "Montana Constitution"
+  jurisdiction: "Montana"
+  jurisdiction_type: "us-state"
+  adopted: "1972-06-06"
+  current_version_or_revision: "Current text as published by Montana legislative and judicial sources"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "en"
+  official_languages:
+    - "English"
+  available_translations: []
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "original-language-only"
+
+source:
+  canonical_url: "https://archive.legmt.gov/bills/mca/title_0000/chapters_index.html"
+  alternate_urls:
+    - "https://courts.mt.gov/External/library/docs/72constit.pdf"
+    - "https://50constitutions.org/mt/constitution"
+  official_publisher: "Montana Legislature / Montana Judicial Branch"
+  constitute_project_url: ""
+  copyright_status: "government-edict"
+  copyright_notes: "Current state constitutional text published by Montana government sources."
+  sourcing_notes: "Retains rights, participation, privacy, and environmental provisions."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/montana-constitution-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Selected because it combines dignity, privacy, participation, and clean-environment language unusually strongly."

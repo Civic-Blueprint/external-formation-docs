@@ -1,0 +1,35 @@
+document:
+  name: "Declaration of the Rights of Man and of the Citizen - selected text"
+  short_name: "France Declaration"
+  jurisdiction: "France"
+  jurisdiction_type: "nation-state"
+  adopted: "1789-08-26"
+  current_version_or_revision: "Conseil constitutionnel publication"
+  retention_mode: "full-text"
+  text_scope: "full-text"
+
+language:
+  original: "fr"
+  official_languages:
+    - "French"
+  available_translations:
+    - "https://www.conseil-constitutionnel.fr/en/declaration-of-human-and-civic-rights-of-26-august-1789"
+  native_expert_needed: true
+  native_expert_language: "French"
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_url: "https://www.conseil-constitutionnel.fr/la-constitution/la-declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+  alternate_urls:
+    - "https://www.conseil-constitutionnel.fr/en/declaration-of-human-and-civic-rights-of-26-august-1789"
+  official_publisher: "Conseil constitutionnel"
+  constitute_project_url: ""
+  copyright_status: "government-edict"
+  copyright_notes: "Foundational legal text published by the French Constitutional Council."
+  sourcing_notes: "Original-language source is French. Retained text below uses the official English rendering for working analysis."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/france-declaration-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Native-language review still desirable because the text is short and wording nuance matters."

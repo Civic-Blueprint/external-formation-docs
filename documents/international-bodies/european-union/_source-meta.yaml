@@ -1,0 +1,35 @@
+document:
+  name: "Charter of Fundamental Rights of the European Union - selected excerpts"
+  short_name: "EU Charter"
+  jurisdiction: "European Union"
+  jurisdiction_type: "international-body"
+  adopted: "2000-12-07"
+  current_version_or_revision: "2012 Official Journal text on EUR-Lex"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "multilingual"
+  official_languages:
+    - "All official EU languages"
+  available_translations:
+    - "https://eur-lex.europa.eu/eli/treaty/char_2012/oj/eng"
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_url: "https://eur-lex.europa.eu/eli/treaty/char_2012/oj/eng"
+  alternate_urls:
+    - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12012P/TXT"
+  official_publisher: "EUR-Lex / Official Journal of the European Union"
+  constitute_project_url: ""
+  copyright_status: "public-publication"
+  copyright_notes: "Official EU legal text published in authentic multilingual form."
+  sourcing_notes: "Retains selected titles and articles relevant to dignity, freedoms, equality, solidarity, and justice."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/eu-charter-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Useful transnational comparator with strong dignity, labor, privacy, and solidarity content."

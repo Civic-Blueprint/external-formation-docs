@@ -1,0 +1,34 @@
+document:
+  name: "Statement on the Cooperative Identity"
+  short_name: "ICA cooperative identity"
+  jurisdiction: "International Cooperative Alliance"
+  jurisdiction_type: "organization"
+  adopted: "1995"
+  current_version_or_revision: "Current public statement on ICA website"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-principles"
+
+language:
+  original: "en"
+  official_languages:
+    - "English"
+  available_translations:
+    - "https://ica.coop/en/cooperatives/cooperative-identity"
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "original-language-only"
+
+source:
+  canonical_url: "https://ica.coop/en/cooperatives/cooperative-identity"
+  alternate_urls: []
+  official_publisher: "International Cooperative Alliance"
+  constitute_project_url: ""
+  copyright_status: "public-publication"
+  copyright_notes: "Public organizational identity statement published by ICA."
+  sourcing_notes: "Retains the definition, values, and seven principles as summarized publicly by ICA."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/ica-cooperative-identity-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Useful organizational comparator for democracy, equity, solidarity, autonomy, and concern for community."

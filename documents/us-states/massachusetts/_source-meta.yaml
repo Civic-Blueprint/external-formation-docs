@@ -1,0 +1,34 @@
+document:
+  name: "Massachusetts Constitution - selected excerpts"
+  short_name: "Massachusetts Constitution"
+  jurisdiction: "Massachusetts"
+  jurisdiction_type: "us-state"
+  adopted: "1780-10-25"
+  current_version_or_revision: "Current text as published by the Massachusetts General Court"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "en"
+  official_languages:
+    - "English"
+  available_translations: []
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "original-language-only"
+
+source:
+  canonical_url: "https://malegislature.gov/Laws/Constitution"
+  alternate_urls:
+    - "https://50constitutions.org/ma/constitution"
+  official_publisher: "Massachusetts General Court"
+  constitute_project_url: ""
+  copyright_status: "government-edict"
+  copyright_notes: "Current constitutional text published by the Massachusetts legislature."
+  sourcing_notes: "Retains natural-rights, popular-sovereignty, anti-capture, and education clauses."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/massachusetts-constitution-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Selected as an older but still influential civic-republican comparator."

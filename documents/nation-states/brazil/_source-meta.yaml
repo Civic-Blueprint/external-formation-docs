@@ -1,0 +1,35 @@
+document:
+  name: "Constitution of the Federative Republic of Brazil - selected excerpts"
+  short_name: "Brazil Constitution"
+  jurisdiction: "Federative Republic of Brazil"
+  jurisdiction_type: "nation-state"
+  adopted: "1988-10-05"
+  current_version_or_revision: "Current official text published by the Supremo Tribunal Federal"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "pt"
+  official_languages:
+    - "Portuguese"
+  available_translations:
+    - "https://www.stf.jus.br/arquivo/cms/legislacaoConstituicao/anexo/BrazilFederalConstitution_EC134_DIGITAL.pdf"
+  native_expert_needed: true
+  native_expert_language: "Portuguese"
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  alternate_urls:
+    - "https://www.stf.jus.br/arquivo/cms/legislacaoConstituicao/anexo/BrazilFederalConstitution_EC134_DIGITAL.pdf"
+  official_publisher: "Supremo Tribunal Federal / Government of Brazil"
+  constitute_project_url: "https://www.constituteproject.org/constitution/Brazil_2017"
+  copyright_status: "government-edict"
+  copyright_notes: "Official constitutional text published by Brazilian government sources."
+  sourcing_notes: "Original-language source is Portuguese. Retained excerpt file uses the official English translation for working analysis."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/brazil-constitution-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Native-language review still desirable because social and environmental provisions are central to the comparison."

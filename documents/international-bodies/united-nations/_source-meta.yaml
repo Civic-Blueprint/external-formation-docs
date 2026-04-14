@@ -1,0 +1,50 @@
+document_set:
+  name: "United Nations foundational rights and charter documents"
+  jurisdiction: "United Nations"
+  jurisdiction_type: "international-body"
+  retained_documents:
+    - "udhr.md"
+    - "un-charter.md"
+  adopted:
+    - "1945-06-26"
+    - "1948-12-10"
+  retention_mode: "mixed"
+  text_scope: "full-text-and-selected-provisions"
+
+language:
+  original: "en"
+  official_languages:
+    - "Arabic"
+    - "Chinese"
+    - "English"
+    - "French"
+    - "Russian"
+    - "Spanish"
+  available_translations:
+    - "https://www.ohchr.org/en/universal-declaration-of-human-rights"
+    - "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    - "https://www.un.org/en/about-us/un-charter/full-text"
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_urls:
+    - "https://www.ohchr.org/en/universal-declaration-of-human-rights"
+    - "https://www.un.org/en/about-us/un-charter/full-text"
+  alternate_urls:
+    - "http://undocs.org/A/RES/217(III)"
+    - "https://treaties.un.org/doc/publication/ctc/uncharter.pdf"
+  official_publisher: "United Nations / OHCHR"
+  constitute_project_url: ""
+  copyright_status: "public-publication"
+  copyright_notes: "UN foundational documents openly published for broad public dissemination."
+  sourcing_notes: "UDHR is retained in full. The UN Charter is retained as selected articles most relevant to principles analysis."
+
+analysis:
+  status: "draft"
+  principle_maps:
+    - "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/udhr-alignment.md"
+    - "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/un-charter-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Paired source set: UDHR for rights and dignity baseline, UN Charter for institutional and peace-order baseline."

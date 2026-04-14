@@ -1,0 +1,34 @@
+document:
+  name: "California Constitution - selected excerpts"
+  short_name: "California Constitution"
+  jurisdiction: "California"
+  jurisdiction_type: "us-state"
+  adopted: "1879-05-07"
+  current_version_or_revision: "Current text as published by California Legislative Information"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "en"
+  official_languages:
+    - "English"
+  available_translations: []
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "original-language-only"
+
+source:
+  canonical_url: "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=CONS&tocTitle=+California+Constitution+-+CONS"
+  alternate_urls:
+    - "https://50constitutions.org/ca/constitution"
+  official_publisher: "California Legislative Information"
+  constitute_project_url: ""
+  copyright_status: "government-edict"
+  copyright_notes: "Current state constitutional text published by the California Legislature."
+  sourcing_notes: "Retains selected rights, openness, privacy, and education provisions."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/california-constitution-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Selected as a strong privacy and openness comparator."

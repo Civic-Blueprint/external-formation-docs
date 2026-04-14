@@ -1,0 +1,40 @@
+document:
+  name: "Constitutive Act of the African Union - selected excerpts"
+  short_name: "African Union Constitutive Act"
+  jurisdiction: "African Union"
+  jurisdiction_type: "international-body"
+  adopted: "2000-07-11"
+  current_version_or_revision: "Official African Union publication"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "multilingual"
+  official_languages:
+    - "Arabic"
+    - "English"
+    - "French"
+    - "Portuguese"
+    - "Spanish"
+    - "Kiswahili"
+  available_translations:
+    - "https://au.int/sites/default/files/pages/34873-file-constitutiveact_en.pdf"
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_url: "https://au.int/en/constitutive-act"
+  alternate_urls:
+    - "https://au.int/sites/default/files/pages/34873-file-constitutiveact_en.pdf"
+  official_publisher: "African Union"
+  constitute_project_url: ""
+  copyright_status: "public-publication"
+  copyright_notes: "Official intergovernmental founding instrument published by the African Union."
+  sourcing_notes: "Retains selected objectives and principles relevant to sovereignty, peace, democracy, and human-rights governance."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/african-union-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Useful comparator for sovereign equality, anti-coup norms, and continental governance objectives."

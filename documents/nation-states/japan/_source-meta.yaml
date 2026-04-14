@@ -1,0 +1,37 @@
+document:
+  name: "Constitution of Japan - selected excerpts"
+  short_name: "Japan Constitution"
+  jurisdiction: "Japan"
+  jurisdiction_type: "nation-state"
+  adopted: "1946-11-03"
+  current_version_or_revision: "Official English translation published by Japanese government sources"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "ja"
+  official_languages:
+    - "Japanese"
+  available_translations:
+    - "https://www.japaneselawtranslation.go.jp/en/laws/view/174"
+    - "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/constitution_e.htm"
+  native_expert_needed: true
+  native_expert_language: "Japanese"
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_url: "https://elaws.e-gov.go.jp/document?lawid=321CONSTITUTION"
+  alternate_urls:
+    - "https://www.japaneselawtranslation.go.jp/en/laws/view/174"
+    - "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/constitution_e.htm"
+  official_publisher: "Government of Japan / Ministry of Justice / House of Representatives"
+  constitute_project_url: "https://www.constituteproject.org/constitution/Japan_1946"
+  copyright_status: "government-edict"
+  copyright_notes: "Official legal text published by Japanese government sources."
+  sourcing_notes: "Original-language source is Japanese. Retained excerpt file uses official English translations for working analysis."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/japan-constitution-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Native-language review still desirable, especially for pacifism and public-welfare phrasing."

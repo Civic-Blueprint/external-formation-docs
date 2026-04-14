@@ -1,0 +1,36 @@
+document:
+  name: "Basic Law for the Federal Republic of Germany - selected excerpts"
+  short_name: "Germany Basic Law"
+  jurisdiction: "Federal Republic of Germany"
+  jurisdiction_type: "nation-state"
+  adopted: "1949-05-23"
+  current_version_or_revision: "Current official text published by the Federal Ministry of Justice"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-provisions"
+
+language:
+  original: "de"
+  official_languages:
+    - "German"
+  available_translations:
+    - "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html"
+  native_expert_needed: true
+  native_expert_language: "German"
+  translation_verification_status: "official-translation"
+
+source:
+  canonical_url: "https://www.gesetze-im-internet.de/gg/"
+  alternate_urls:
+    - "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html"
+    - "https://www.bundesverfassungsgericht.de/EN/BasicLawLegalBasis/TheBasicLaw/thebasiclaw_node.html"
+  official_publisher: "Federal Ministry of Justice"
+  constitute_project_url: "https://www.constituteproject.org/constitution/German_Federal_Republic_2019"
+  copyright_status: "government-edict"
+  copyright_notes: "Official legal text with official English translation published by German government sources."
+  sourcing_notes: "Original-language source is German. Retained excerpt file relies on official English translation for working analysis."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/germany-basic-law-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Native-language review still desirable even with official English translation."

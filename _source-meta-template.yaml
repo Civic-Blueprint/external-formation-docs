@@ -1,0 +1,32 @@
+document:
+  name: ""
+  short_name: ""
+  jurisdiction: ""
+  jurisdiction_type: "" # nation-state | us-state | international-body | organization
+  adopted: ""
+  current_version_or_revision: ""
+  retention_mode: "" # full-text | curated-excerpt | link-only
+  text_scope: "" # full-text | selected-provisions | metadata-only
+
+language:
+  original: "" # ISO 639-1 code when practical
+  official_languages: []
+  available_translations: []
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "unverified"
+
+source:
+  canonical_url: ""
+  alternate_urls: []
+  official_publisher: ""
+  constitute_project_url: ""
+  copyright_status: "" # public-domain | government-edict | public-publication | restricted | unknown
+  copyright_notes: ""
+  sourcing_notes: ""
+
+analysis:
+  status: "not-started" # not-started | in-progress | draft | reviewed | complete
+  principle_map: ""
+  exchange_path: ""
+  notes: ""

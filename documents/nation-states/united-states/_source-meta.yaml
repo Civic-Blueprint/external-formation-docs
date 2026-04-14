@@ -1,0 +1,45 @@
+document_set:
+  name: "United States founding documents"
+  jurisdiction: "United States of America"
+  jurisdiction_type: "nation-state"
+  retained_documents:
+    - "us-constitution.md"
+    - "bill-of-rights.md"
+    - "declaration-of-independence.md"
+  adopted:
+    - "1776-07-04"
+    - "1787-09-17"
+    - "1791-12-15"
+  retention_mode: "full-text"
+  text_scope: "full-text"
+
+language:
+  original: "en"
+  official_languages:
+    - "English"
+  available_translations: []
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "original-language-only"
+
+source:
+  canonical_urls:
+    - "https://www.archives.gov/founding-docs/declaration-transcript"
+    - "https://www.archives.gov/founding-docs/constitution-transcript"
+    - "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+  alternate_urls:
+    - "https://www.archives.gov/founding-docs"
+  official_publisher: "U.S. National Archives and Records Administration"
+  constitute_project_url: ""
+  copyright_status: "public-domain"
+  copyright_notes: "Founding legal and public documents of the United States. Safe to retain in full."
+  sourcing_notes: "Texts retained here as analysis-ready versions with normalized markdown structure. Original spelling and punctuation may vary slightly from the facsimile transcript pages."
+
+analysis:
+  status: "draft"
+  principle_maps:
+    - "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/us-constitution-alignment.md"
+    - "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/us-bill-of-rights-alignment.md"
+    - "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/declaration-of-independence-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "The Constitution and Bill of Rights are analyzed separately because the rights language and structural design language operate at different levels."

@@ -1,0 +1,35 @@
+document:
+  name: "B Corp Declaration of Interdependence"
+  short_name: "B Corp Declaration"
+  jurisdiction: "B Lab / Certified B Corporation movement"
+  jurisdiction_type: "organization"
+  adopted: "movement-era founding declaration"
+  current_version_or_revision: "Current public text on B Lab and movement materials"
+  retention_mode: "curated-excerpt"
+  text_scope: "selected-text"
+
+language:
+  original: "en"
+  official_languages:
+    - "English"
+  available_translations:
+    - "https://www.bcorporation.net/"
+  native_expert_needed: false
+  native_expert_language: ""
+  translation_verification_status: "original-language-only"
+
+source:
+  canonical_url: "https://www.bcorporation.net/"
+  alternate_urls:
+    - "https://www.bcorporation.net/en-us/"
+  official_publisher: "B Lab / B Corporation"
+  constitute_project_url: ""
+  copyright_status: "public-publication"
+  copyright_notes: "Public movement declaration."
+  sourcing_notes: "Retains the public declaration language used to describe the B Corp movement's stakeholder commitments."
+
+analysis:
+  status: "draft"
+  principle_map: "https://github.com/Civic-Blueprint/project-2028/blob/main/formation-docs/analysis/principle-maps/b-corp-declaration-alignment.md"
+  exchange_path: "https://github.com/Civic-Blueprint/project-2028/blob/main/agent/exchanges/formation-document-comparative-analysis-exchange.md"
+  notes: "Useful short-form organizational comparator for stakeholder duty and interdependence."
